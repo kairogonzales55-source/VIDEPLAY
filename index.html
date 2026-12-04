@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10101b">
+  <meta name="description" content="Videplay: descubre videos musicales de todos los géneros y épocas.">
+  <title>Videplay — Música para todos los momentos</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Videplay inicio"><span class="brand-mark">▶</span> VIDE<span>PLAY</span></a>
+    <span class="top-note">Tu música, tu momento</span>
+  </header>
+
+  <main class="page">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">DESCUBRE · ESCUCHA · DISFRUTA</p>
+        <h1>La música que<br><span>te mueve.</span></h1>
+        <p class="hero-text">Encuentra videos musicales de tus artistas favoritos, desde clásicos inolvidables hasta los éxitos de hoy.</p>
+        <form id="search-form" class="search-bar">
+          <span aria-hidden="true">⌕</span>
+          <input id="search-input" type="search" placeholder="Busca una canción o artista..." aria-label="Buscar canción o artista">
+          <button type="submit">Buscar</button>
+        </form>
+        <p class="search-hint">Los resultados se abren en YouTube para reproducirlos desde su fuente oficial.</p>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="disc"><div class="disc-center">V</div></div>
+        <div class="equalizer"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="floating-note">♫</div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-heading">
+        <div><p class="eyebrow">EXPLORA A TU MANERA</p><h2>Géneros musicales</h2></div>
+      </div>
+      <div id="genre-list" class="genre-grid">
+        <button class="genre-card active" data-query="música popular éxitos"><span>✨</span><b>Para ti</b></button>
+        <button class="genre-card" data-query="reggaeton hits"><span>🔥</span><b>Reggaetón</b></button>
+        <button class="genre-card" data-query="rock clásico y actual"><span>🎸</span><b>Rock</b></button>
+        <button class="genre-card" data-query="música pop hits"><span>💫</span><b>Pop</b></button>
+        <button class="genre-card" data-query="bachata romántica"><span>💃</span><b>Bachata</b></button>
+        <button class="genre-card" data-query="salsa música"><span>🎺</span><b>Salsa</b></button>
+        <button class="genre-card" data-query="música cristiana"><span>🎶</span><b>Cristiana</b></button>
+        <button class="genre-card" data-query="música electrónica"><span>⚡</span><b>Electrónica</b></button>
+        <button class="genre-card" data-query="música de los 80 90 clásicos"><span>📻</span><b>Clásicos</b></button>
+        <button class="genre-card" data-query="música regional mexicana"><span>🤠</span><b>Regional</b></button>
+      </div>
+    </section>
+
+    <section class="section discovery">
+      <div class="section-heading">
+        <div><p class="eyebrow">EMPIEZA A DESCUBRIR</p><h2 id="discovery-title">Videos para explorar</h2></div>
+        <span class="live-label"><i></i> Explora en YouTube</span>
+      </div>
+      <div id="suggestions" class="suggestion-grid">
+        <button class="suggestion" data-search="los mejores videos musicales actuales"><span class="suggestion-icon">▶</span><span><b>Éxitos actuales</b><small>Lo que suena hoy</small></span><span class="arrow">↗</span></button>
+        <button class="suggestion" data-search="grandes clásicos de la música"><span class="suggestion-icon purple">♫</span><span><b>Grandes clásicos</b><small>Canciones para recordar</small></span><span class="arrow">↗</span></button>
+        <button class="suggestion" data-search="videos musicales más populares"><span class="suggestion-icon pink">♪</span><span><b>Videos populares</b><small>Descubre nuevos favoritos</small></span><span class="arrow">↗</span></button>
+      </div>
+    </section>
+
+    <section class="favorites section">
+      <div class="section-heading"><div><p class="eyebrow">GUARDADOS EN ESTE DISPOSITIVO</p><h2>Mis favoritos <span class="count" id="favorite-count">0</span></h2></div></div>
+      <div id="favorites-list" class="favorites-list"><p class="empty-state">Todavía no tienes favoritos. Guarda búsquedas que quieras encontrar fácilmente.</p></div>
+    </section>
+  </main>
+
+  <footer><a class="brand small" href="#">▶ VIDE<span>PLAY</span></a><p>Videplay te ayuda a descubrir música. Los videos se reproducen en YouTube y pertenecen a sus respectivos creadores.</p></footer>
+  <script src="app.js"></script>
+</body>
+</html>
